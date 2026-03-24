@@ -23,8 +23,8 @@ ABBREVIATED LOTTO SYSTEMS
 
 
 """
-svih 4506 izvlacenja
-30.07.1985.- 04.11.2025.
+svih 4584 izvlacenja
+30.07.1985.- 20.03.2026.
 """
 
 
@@ -52,7 +52,7 @@ tf.random.set_seed(SEED)
 # -----------------------------
 # 1️⃣ Load and preprocess data
 # -----------------------------
-df = pd.read_csv('/Users/4c/Desktop/GHQ/data/loto7_4584_k23.csv', header=None)
+df = pd.read_csv('/data/loto7_4584_k23.csv', header=None)
 
 
 # Normalize the data
@@ -139,14 +139,11 @@ Epoch 85/1200
   1/130 [..............................] - ETA: 0s - loss: 0.0101/130 [======================>.......] - ETA: 0s - loss: 0.0130/130 [==============================] - 0s 658us/step - loss: 0.0288 - mae: 0.1356 - val_loss: 0.0295 - val_mae: 0.1380 - lr: 1.2500e-05
 
 The predicted next set of numbers is: 
-[5, 10, 15, 20, 25, 30, 35]
+[5, x, 15, y, 25, z, 35]
 
 Test MSE: 0.03138892 | Test MAE: 0.14292455
 Saved model: loto_keras2D_v2.keras
 """
-
-
-
 
 
 
@@ -166,7 +163,3 @@ typing-extensions-4.15.0
 
 numpy 1.26.4
 """
-
-
-
- 
